@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on:<br>Web development projects, Discord server development, bot creation, and interactive front-end experiences (HTML, CSS, JavaScript).<br><br>👯 I’m looking to collaborate on:<br>Open-source projects, web applications, and Discord bots that require clean code and creative problem-solving.<br><br>🤝 I’m looking for help with:<br>Improving my skills in software engineering, embedded systems, and cybersecurity—domains I aim to specialize in.<br><br>🌱 I’m currently learning:<br>Python, algorithms, JavaScript (advanced), software engineering fundamentals, and German (currently B1).<br><br>💬 Ask me about:<br>Web development, Discord bot development, freelancing as a beginner developer, or anything related to HTML/CSS/JS.<br><br>⚡ Fun fact:<br>I build real projects while still in high school, combining IT and electrical engineering because I want to work in automotive embedded systems.
+🔭 I’m currently a student working on:<br>Web development projects, Discord server development, bot creation, and interactive front-end experiences (HTML, CSS, JavaScript).<br><br>👯 I’m looking to collaborate on:<br>Open-source projects, web applications, and Discord bots that require clean code and creative problem-solving.<br><br>🤝 I’m looking for help with:<br>Improving my skills in software engineering, embedded systems, and cybersecurity—domains I aim to specialize in.<br><br>🌱 I’m currently learning:<br>Python, algorithms, JavaScript (advanced), software engineering fundamentals, and German (currently B1).<br><br>💬 Ask me about:<br>Web development, Discord bot development, freelancing as a beginner developer, or anything related to HTML/CSS/JS.<br><br>⚡ Fun fact:<br>I build real projects while still in high school, combining IT and electrical engineering because I want to work in automotive embedded systems.
 
 
 ## 🌐 Socials:
@@ -15,8 +15,7 @@
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=Mouadh-Jbeli&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Mouadh-Jbeli&limit=5&theme=dark&combine_all_yearly_contributions=true)
+
 
 ---
 [![](https://visitcount.itsvg.in/api?id=Mouadh-Jbeli&icon=0&color=0)](https://visitcount.itsvg.in)
